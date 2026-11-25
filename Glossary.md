@@ -34,7 +34,7 @@ OKLab distance measures how far apart two colors are in a perceptual color space
 
 ## Resolver
 
-An object that applies the same color settings to each label or collection you give it.
+An object that applies the same color settings to each label or collection you give it. [Configure your first resolver](https://github.com/HusteDev/texthue/wiki/Configure-your-first-resolver) shows what to pass in and how to use the result.
 
 ## Identity and normalization
 

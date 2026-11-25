@@ -1,3 +1,5 @@
+Start with [the step-by-step resolver example](https://github.com/HusteDev/texthue/wiki/Configure-your-first-resolver#javascript-and-typescript) to create badges and check your output.
+
 ![The same username keeps its badge color in chat, task tracking, and on-call scheduling](https://raw.githubusercontent.com/HusteDev/texthue/main/packages/npm/assets/gallery.svg)
 
 ```js

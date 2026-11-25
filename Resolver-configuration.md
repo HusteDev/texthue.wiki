@@ -1,3 +1,5 @@
+New to resolvers? [Configure your first resolver](https://github.com/HusteDev/texthue/wiki/Configure-your-first-resolver) walks through construction, two lookups, and the expected badge colors in JavaScript, Python, and Go.
+
 ## Replay a configuration
 
 A configured [resolver](https://github.com/HusteDev/texthue/wiki/Glossary#resolver) can export its expanded settings for replay in another

@@ -34,6 +34,8 @@ python -m pip install texthue
 go get github.com/HusteDev/texthue/packages/go
 ```
 
+For a complete badge example using a reusable configuration in the three primary languages, see [Configure your first resolver](https://github.com/HusteDev/texthue/wiki/Configure-your-first-resolver).
+
 ## Resolve your first label
 
 Each example resolves the same label, then reads its fill color for a light and a dark background. The hex values match in these examples.

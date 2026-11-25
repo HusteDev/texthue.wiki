@@ -1,3 +1,5 @@
+Start with [the step-by-step resolver example](https://github.com/HusteDev/texthue/wiki/Configure-your-first-resolver#go) to create badges and check your output.
+
 `texthue` turns exact text into repeatable light/dark color sets in Hex, RGB, HSL, and [OKLCH](https://github.com/HusteDev/texthue/wiki/Glossary#color-formats). This native Go implementation requires Go 1.23+ and uses the standard library for SHA-256. Its sole external runtime dependency is `golang.org/x/text` for Unicode [normalization](https://github.com/HusteDev/texthue/wiki/Glossary#identity-and-normalization). It has no global mutable configuration and can be called concurrently. Results match the JavaScript/TypeScript and Python libraries.
 
 ```bash

@@ -1,3 +1,5 @@
+Start with [the step-by-step resolver example](https://github.com/HusteDev/texthue/wiki/Configure-your-first-resolver#python) to create badges and check your output.
+
 `texthue` maps exact text to repeatable light/dark colors with Hex, RGB, HSL, and [OKLCH](https://github.com/HusteDev/texthue/wiki/Glossary#color-formats) output. This is a synchronous native Python implementation with no runtime dependencies. It supports Python 3.11+ and includes frozen dataclass results and typed option mappings and a `py.typed` marker. Its results match the JavaScript/TypeScript and Go libraries.
 
 ```bash
