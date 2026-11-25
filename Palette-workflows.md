@@ -18,6 +18,8 @@ npm run site
 
 Open `http://127.0.0.1:8000/site/`. Enter one label per line and select **Generate Palette**. The **Hash**, **Assigned**, and **[Registry](https://github.com/HusteDev/texthue/wiki/Glossary#registry)** columns show the same labels under each assignment method. Expand **Fill attributes** for the current [theme](https://github.com/HusteDev/texthue/wiki/Glossary#theme-and-role) or **Full color set** for the complete API result. Select the question mark beside a setting for its definition. The brand examples immediately regenerate the comparison with [Coastal duo (2 colors)](https://hustedev.github.io/texthue/site/?brand=duo) · [Print studio (4 colors)](https://hustedev.github.io/texthue/site/?brand=studio) · [Market stalls (8 colors)](https://hustedev.github.io/texthue/site/?brand=market). Switch themes to inspect both sets of fills. Select a [vision profile](https://github.com/HusteDev/texthue/wiki/Glossary#vision-profile) to see its simulated colors. Enable **Optimize new placements** and inspect again to compare how the selected profile affects assignment.
 
+To share your edits, select **Generate Palette**, wait for the updated results, then use [Copy link to this palette](https://github.com/HusteDev/texthue/wiki/Read-the-palette-inspector#copy-link-to-this-palette).
+
 ## Render a badge
 
 Use the fill and its paired foreground from the same [theme](https://github.com/HusteDev/texthue/wiki/Glossary#theme-and-role). For standalone text on the configured page background, use the text role.

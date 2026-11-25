@@ -8,3 +8,18 @@ Open a preset to compare its defaults: [Labels](https://hustedev.github.io/texth
 Compare the same six labels across vision profiles: [Normal](https://hustedev.github.io/texthue/site/?vision=normal) · [Protan](https://hustedev.github.io/texthue/site/?vision=protan) · [Deutan](https://hustedev.github.io/texthue/site/?vision=deutan) · [Tritan](https://hustedev.github.io/texthue/site/?vision=tritan).
 
 Select the question mark beside a field or column for its definition. See [[Glossary]] for the terms used across the handbook.
+
+## Copy link to this palette
+
+**After editing labels or settings, select Generate Palette and wait for the results to update.** Then select **Copy link to this palette** above the results. The button shares the last successfully generated palette. Anyone who opens the link sees that palette generated automatically.
+
+For example, open [Coastal duo](https://hustedev.github.io/texthue/site/?brand=duo), add `Support` on a new line, and switch the theme to **dark**. Select **Generate Palette**. Once the table shows the Support row with the dark-theme swatches, copy the link. Copying before generating would share the earlier labels and theme.
+
+The link contains the inputs used for that run:
+
+- The labels in their original order and the resolver options, including any applied [preset or brand colors](https://github.com/HusteDev/texthue/wiki/Glossary#preset-and-brand-palette).
+- The light or dark theme, selected [vision profile](https://github.com/HusteDev/texthue/wiki/Glossary#vision-profile), and whether new placements were optimized for that profile.
+- The minimum [OKLab distance](https://github.com/HusteDev/texthue/wiki/Glossary#distance-and-contrast) and whether identity shapes were enabled.
+- Any supplied [registry](https://github.com/HusteDev/texthue/wiki/Glossary#registry) and any comparison baseline used for that run.
+
+These inputs travel in the URL itself. Anyone with the link can read the included labels and configuration. To share later edits, generate again and copy a new link.
