@@ -16,7 +16,7 @@ npm ci
 npm run site
 ```
 
-Open `http://127.0.0.1:8000/site/`. Enter one label per line and select **Generate Palette**. The **Hash**, **Assigned**, and **[Registry](https://github.com/HusteDev/texthue/wiki/Glossary#registry)** columns show the same labels under each assignment method. Expand **Fill attributes** for the current [theme](https://github.com/HusteDev/texthue/wiki/Glossary#theme-and-role) or **Full color set** for the complete API result. Select the question mark beside a setting for its definition. The brand examples immediately regenerate the comparison with two, four, or eight brand colors. Switch themes to inspect both sets of fills. Select a [vision profile](https://github.com/HusteDev/texthue/wiki/Glossary#vision-profile) to see its simulated colors. Enable **Optimize new placements** and inspect again to compare how the selected profile affects assignment.
+Open `http://127.0.0.1:8000/site/`. Enter one label per line and select **Generate Palette**. The **Hash**, **Assigned**, and **[Registry](https://github.com/HusteDev/texthue/wiki/Glossary#registry)** columns show the same labels under each assignment method. Expand **Fill attributes** for the current [theme](https://github.com/HusteDev/texthue/wiki/Glossary#theme-and-role) or **Full color set** for the complete API result. Select the question mark beside a setting for its definition. The brand examples immediately regenerate the comparison with [Coastal duo (2 colors)](https://hustedev.github.io/texthue/site/?brand=duo) · [Print studio (4 colors)](https://hustedev.github.io/texthue/site/?brand=studio) · [Market stalls (8 colors)](https://hustedev.github.io/texthue/site/?brand=market). Switch themes to inspect both sets of fills. Select a [vision profile](https://github.com/HusteDev/texthue/wiki/Glossary#vision-profile) to see its simulated colors. Enable **Optimize new placements** and inspect again to compare how the selected profile affects assignment.
 
 ## Render a badge
 
@@ -34,6 +34,8 @@ console.log(fill.hex, onFill.hex);
 Read each column from top to bottom to follow one label. **Normal** shows the original fill. **[Protan](https://github.com/HusteDev/texthue/wiki/Glossary#vision-profile)** simulates reduced sensitivity to red light, **deutan** to green light, and **tritan** to blue light. Look for labels that become hard to tell apart within a row. The simulation changes the preview while the application receives the original colors.
 
 ![Six collection colors shown under normal, protan, deutan, and tritan vision profiles.](https://raw.githubusercontent.com/HusteDev/texthue/main/docs/assets/vision.svg)
+
+Open the illustrated labels in the inspector: [Normal](https://hustedev.github.io/texthue/site/?vision=normal) · [Protan](https://hustedev.github.io/texthue/site/?vision=protan) · [Deutan](https://hustedev.github.io/texthue/site/?vision=deutan) · [Tritan](https://hustedev.github.io/texthue/site/?vision=tritan).
 
 Inspect final rendered fills for the [theme](https://github.com/HusteDev/texthue/wiki/Glossary#theme-and-role) and vision profile used by your audience. The palette analysis returns indices in input order. Use that same order to recover the label names. Shape markers can repeat. Keep a visible text label when identity matters.
 

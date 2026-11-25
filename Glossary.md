@@ -16,9 +16,15 @@ A theme describes the light or dark surface where a label appears. A role tells 
 
 ## Preset and brand palette
 
+Try a role preset: [Labels](https://hustedev.github.io/texthue/site/?preset=labels) · [Controls](https://hustedev.github.io/texthue/site/?preset=controls) · [Chart](https://hustedev.github.io/texthue/site/?preset=chart) · [Subdued](https://hustedev.github.io/texthue/site/?preset=subdued) · [Mono](https://hustedev.github.io/texthue/site/?preset=mono).
+
+Try a fixed brand palette: [Coastal duo (2 colors)](https://hustedev.github.io/texthue/site/?brand=duo) · [Print studio (4 colors)](https://hustedev.github.io/texthue/site/?brand=studio) · [Market stalls (8 colors)](https://hustedev.github.io/texthue/site/?brand=market).
+
 A preset selects defaults for a use case such as charts or controls. A brand palette supplies named colors the resolver can choose from. With only two brand colors, three distinct labels can share a fill. [Configure a brand palette](https://github.com/HusteDev/texthue/wiki/Resolver-configuration#brand-palettes-and-overrides).
 
 ## Vision profile
+
+Open the six-label comparison in the inspector: [Normal](https://hustedev.github.io/texthue/site/?vision=normal) · [Protan](https://hustedev.github.io/texthue/site/?vision=protan) · [Deutan](https://hustedev.github.io/texthue/site/?vision=deutan) · [Tritan](https://hustedev.github.io/texthue/site/?vision=tritan).
 
 Normal shows the original colors. Protan, deutan, and tritan simulate changes in red-, green-, and blue-sensitive cone responses, respectively. Compare neighboring swatches within each simulation to spot labels that need text or shapes as another cue. [Compare the four previews](https://github.com/HusteDev/texthue/wiki/Palette-workflows#find-labels-that-need-another-visual-cue).
 

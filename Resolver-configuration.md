@@ -72,6 +72,8 @@ registries untouched.
 
 ## Brand palettes and overrides
 
+Try the same labels with different numbers of brand colors: [Coastal duo (2 colors)](https://hustedev.github.io/texthue/site/?brand=duo) · [Print studio (4 colors)](https://hustedev.github.io/texthue/site/?brand=studio) · [Market stalls (8 colors)](https://hustedev.github.io/texthue/site/?brand=market).
+
 Use `overrides` to pin a label to a hex fill for both [themes](https://github.com/HusteDev/texthue/wiki/Glossary#theme-and-role), or supply distinct light and dark fills. A palette entry has a stable `id` and at least one theme color. A single supplied theme color applies to both. The [resolver](https://github.com/HusteDev/texthue/wiki/Glossary#resolver) prefers palette entries meeting the fill target in both themes, then ranks them by the SHA-256 digest of the identity digest followed by the UTF-8 entry ID. Reordering entries preserves assignments.
 
 ```typescript
@@ -112,6 +114,8 @@ The [full specification](https://github.com/HusteDev/texthue/blob/main/SPECIFICA
 The algorithm uses the [WCAG](https://github.com/HusteDev/texthue/wiki/Glossary#contrast-models) relative-luminance contrast formula. Its checks cover the returned opaque sRGB color pairs. They do not assess font size, surrounding content, transparency, gradients, hover states, or the accessibility of a complete interface. Distinct inputs can collide or look similar; this is not a categorical palette optimizer or a security hash API. A color reveals very little hash information but is still deterministic, so do not treat it as anonymization. Prefer a stable, non-secret ID over a rotating access token.
 
 ## All tuning controls
+
+Compare role presets on the same labels. Controls raises the contrast target, Chart increases saturation, Subdued reduces it, and Mono uses gray. Open a preset: [Labels](https://hustedev.github.io/texthue/site/?preset=labels) · [Controls](https://hustedev.github.io/texthue/site/?preset=controls) · [Chart](https://hustedev.github.io/texthue/site/?preset=chart) · [Subdued](https://hustedev.github.io/texthue/site/?preset=subdued) · [Mono](https://hustedev.github.io/texthue/site/?preset=mono).
 
 Option paths below use the shared JSON names. TypeScript and Python use these directly; Go exposes native structs with matching JSON tags.
 
