@@ -4,7 +4,16 @@ TextHue gives a text label repeatable colors. Start with the decision your appli
 | --- | --- |
 | Give a username the same badge color across apps | [[Choose an assignment method]] |
 | Keep chart series distinct as new ones arrive | [[Choose an assignment method]] |
-| Understand the comparison table or try a brand palette | [[Read the palette inspector]] |
-| Look up a term such as *registry*, *onFill*, or *deutan* | [[Glossary]] |
+| Understand the comparison table or try a [brand palette](https://github.com/HusteDev/texthue/wiki/Glossary#preset-and-brand-palette) | [[Read the palette inspector]] |
+| Look up a term such as *[registry](https://github.com/HusteDev/texthue/wiki/Glossary#registry)*, [`onFill`](https://github.com/HusteDev/texthue/wiki/Glossary#theme-and-role), or *[deutan](https://github.com/HusteDev/texthue/wiki/Glossary#vision-profile)* | [[Glossary]] |
 
-For installation and language-specific APIs, use the [package guide](https://github.com/HusteDev/texthue/blob/main/docs/PACKAGES.md). Select your release tag in GitHub when working with an older version.
+For installation and language-specific APIs, use the [package guide](https://github.com/HusteDev/texthue/wiki/Packages-and-installation). For a historical release, read the specification in that release’s source tag.
+
+
+## Guides and reference
+
+- [Packages and installation](https://github.com/HusteDev/texthue/wiki/Packages-and-installation)
+- [Color results](https://github.com/HusteDev/texthue/wiki/Color-results)
+- [Resolver configuration](https://github.com/HusteDev/texthue/wiki/Resolver-configuration)
+- [Palette workflows](https://github.com/HusteDev/texthue/wiki/Palette-workflows)
+- [Glossary](https://github.com/HusteDev/texthue/wiki/Glossary)
