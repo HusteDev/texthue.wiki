@@ -18,7 +18,7 @@ A theme describes the light or dark surface where a label appears. A role tells 
 
 Try a role preset: [Labels](https://hustedev.github.io/texthue/site/?preset=labels) · [Controls](https://hustedev.github.io/texthue/site/?preset=controls) · [Chart](https://hustedev.github.io/texthue/site/?preset=chart) · [Subdued](https://hustedev.github.io/texthue/site/?preset=subdued) · [Mono](https://hustedev.github.io/texthue/site/?preset=mono).
 
-Try a fixed brand palette: [Coastal duo (2 colors)](https://hustedev.github.io/texthue/site/?brand=duo) · [Print studio (4 colors)](https://hustedev.github.io/texthue/site/?brand=studio) · [Market stalls (8 colors)](https://hustedev.github.io/texthue/site/?brand=market).
+Try a fixed brand palette: [Coastal duo (2 colors)](https://hustedev.github.io/texthue/site/?brand=duo) · [Print studio (4 colors)](https://hustedev.github.io/texthue/site/?brand=studio) · [Market stalls (8 colors)](https://hustedev.github.io/texthue/site/?brand=market). Switch **Brand mode** between [Fixed brand palette](https://hustedev.github.io/texthue/site/?brand=studio&mode=fixed) for exact fills and [Brand anchors](https://hustedev.github.io/texthue/site/?brand=studio&mode=anchors) for hash-generated variations. [Compare the two modes](https://github.com/HusteDev/texthue/wiki/Resolver-configuration#fixed-brand-palette-and-brand-anchors).
 
 A preset selects defaults for a use case such as charts or controls. A brand palette supplies named colors the resolver can choose from. With only two brand colors, three distinct labels can share a fill. [Configure a brand palette](https://github.com/HusteDev/texthue/wiki/Resolver-configuration#brand-palettes-and-overrides).
 

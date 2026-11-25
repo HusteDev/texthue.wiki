@@ -99,6 +99,24 @@ strong each use their own pair. Background, subtle, and muted have no independen
 target when requested as surfaces.
 
 
+### Fixed brand palette and brand anchors
+
+Use **Fixed brand palette** for approved badge fills. Each label selects a named entry. With the Print studio example, `research` and `design` both select leaf (`#577445`) in the light theme, even with other entries available.
+
+Use **Brand anchors** when the brand colors should guide a larger family of fills. TextHue uses the label hash to select an anchor and a nearby hue (within 15 degrees before any configured hue restrictions). Each theme uses its own anchor color. The hash and role profile set the lightness and chroma, with chroma capped relative to the anchor. Related labels can still look similar. Use the Assigned column to compare collection-aware placements. An explicit label override still uses its exact fill.
+
+Compare the same three labels: [Print studio with fixed fills](https://hustedev.github.io/texthue/site/?brand=studio&mode=fixed) · [Print studio with brand anchors](https://hustedev.github.io/texthue/site/?brand=studio&mode=anchors).
+
+The inspector and the JavaScript/TypeScript implementation on main support `paletteMode: 'anchors'`. Omitting the option uses fixed fills. Other language ports currently support their existing palette behavior.
+
+```js
+const resolver = createResolver({
+  paletteMode: 'anchors',
+  palette: [{ id: 'ocean', light: '#176b83', dark: '#73c8dc' }],
+});
+const fill = resolver.resolve('research').light.fill.hex;
+```
+
 ## Algorithm
 
 The [full specification](https://github.com/HusteDev/texthue/blob/main/SPECIFICATION.md) defines exact matrices, ordering, rounding, error handling, and portability rules. Each package includes a copy of it. The algorithm identifier is **`text-to-color-v1`**. It is part of the hashed payload and is independent of package versions: any change to the color mapping is released under a new identifier, so existing assignments never change silently.
