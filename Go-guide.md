@@ -143,3 +143,7 @@ The [complete included specification](https://github.com/HusteDev/texthue/blob/m
 To develop against a repository checkout from another module, add a `replace` directive pointing at the `packages/go` directory. From the repository root, `python tools/verify.py` also compares generated cases across Go, Python, and JavaScript.
 
 [MIT license](https://github.com/HusteDev/texthue/blob/main/packages/go/LICENSE). Adapted color conversions also carry the [W3C notice](https://github.com/HusteDev/texthue/blob/main/packages/go/THIRD_PARTY_NOTICES.md).
+
+## Clean-install roster example
+
+[Install the package in a fresh consumer and run the roster](https://github.com/HusteDev/texthue/tree/main/examples/roster#go). Resolve a badge for one username, assign colors to the team, then use a saved registry to restore a returning teammate’s color.

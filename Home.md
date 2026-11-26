@@ -2,6 +2,7 @@ TextHue gives a text label repeatable colors. Start with the decision your appli
 
 | I want to… | Read |
 | --- | --- |
+| Install a package and keep board colors across restarts | [Roster quickstarts for JavaScript/TypeScript, Python and Go](https://github.com/HusteDev/texthue/tree/main/examples/roster) |
 | Build my first badge in JavaScript, Python, or Go | [Configure your first resolver](https://github.com/HusteDev/texthue/wiki/Configure-your-first-resolver) |
 | Give a username the same badge color across apps | [[Choose an assignment method]] |
 | Keep chart series distinct as new ones arrive | [[Choose an assignment method]] |

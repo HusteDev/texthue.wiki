@@ -127,3 +127,7 @@ The [full included specification](https://github.com/HusteDev/texthue/blob/main/
 Run any example with the interpreter where `texthue` is installed. To work from a repository checkout, install the package in editable mode with `python -m pip install -e ./packages/python`. From the repository root, `python tools/verify.py` runs every example and checks Python/JavaScript/Go parity. Installed wheels also contain this README, the specification, and notices under `texthue/_docs/`; the example scripts ship in the source distribution and the repository only.
 
 [MIT license](https://github.com/HusteDev/texthue/blob/main/packages/python/LICENSE). Adapted color conversions also carry the [W3C notice](https://github.com/HusteDev/texthue/blob/main/packages/python/THIRD_PARTY_NOTICES.md).
+
+## Clean-install roster example
+
+[Install the package in a fresh consumer and run the roster](https://github.com/HusteDev/texthue/tree/main/examples/roster#python). Resolve a badge for one username, assign colors to the team, then use a saved registry to restore a returning teammate’s color.

@@ -71,3 +71,7 @@ func main() {
     fmt.Println(colors.Dark.Fill.Hex)  // #255464
 }
 ```
+
+## Run a roster through three sessions
+
+[Clean-install quickstarts and runnable source](https://github.com/HusteDev/texthue/tree/main/examples/roster). Start with Mira and Lee, replace Lee with Nico, then bring Lee back. Compare the username badge color with the assigned board color and inspect the saved registry between runs.

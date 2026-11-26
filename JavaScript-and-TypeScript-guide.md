@@ -169,3 +169,7 @@ The [complete included specification](https://github.com/HusteDev/texthue/blob/m
 To work from a repository checkout, run `npm ci` and `npm run build` at the root; the examples then resolve the workspace package. `npm run test:types` checks the TypeScript example and public declarations without emitting files, `npm run examples --workspace texthue` executes the JavaScript examples, and `npm test` runs the conformance suite. `python tools/verify.py` additionally runs the Python and Go parity tests.
 
 [MIT license](https://github.com/HusteDev/texthue/blob/main/packages/npm/LICENSE). Adapted color conversions also carry the [W3C notice](https://github.com/HusteDev/texthue/blob/main/packages/npm/THIRD_PARTY_NOTICES.md).
+
+## Clean-install roster example
+
+[Install the package in a fresh consumer and run the roster](https://github.com/HusteDev/texthue/tree/main/examples/roster#javascript-and-typescript). Resolve a badge for one username, assign colors to the team, then use a saved registry to restore a returning teammate’s color.

@@ -83,3 +83,7 @@ The first and third lines match. Looking up Nico in between has no effect on Mir
 Replace `assignees` with `projects` in the constructor and run the same program. Compare Mira’s first line with the output above. Then change it back. This illustrates why two apps that share username colors should agree on the namespace as well as the username.
 
 If you need neighboring series to be distinguishable, pass all their names together using [collection assignment](https://github.com/HusteDev/texthue/wiki/Color-results#assigning-a-collection). If adding a series should preserve earlier placements, follow [Restore a registry and add a label](https://github.com/HusteDev/texthue/wiki/Palette-workflows#restore-a-registry-and-add-a-label). For a particular setting, go to the [configuration reference](https://github.com/HusteDev/texthue/wiki/Resolver-configuration).
+
+## Run a roster through three sessions
+
+[Clean-install quickstarts and runnable source](https://github.com/HusteDev/texthue/tree/main/examples/roster). Start with Mira and Lee, replace Lee with Nico, then bring Lee back. Compare the username badge color with the assigned board color and inspect the saved registry between runs.
